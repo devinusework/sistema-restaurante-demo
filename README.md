@@ -14,4 +14,4 @@ Demostración gratuita y estática de un sistema para restaurantes. No requiere 
 
 Para el circuito conectado, abre cada rol en una pestaña distinta. En Mesero abre una mesa y elige **Mostrar QR → Abrir menú en otra pestaña**. Usa el PIN de esa mesa, no el PIN individual. Levanta una comanda, apruébala, prepárala, confirma la entrega y cobra. La mesa sólo queda libre después de confirmar salida y limpieza. **Reiniciar demo** borra los cambios locales.
 
-Los archivos de este repositorio son la salida estática publicada mediante GitHub Pages desde `main` / raíz. Para una prueba de varios dispositivos sincronizados se requiere un servidor, que esta publicación no incluye.
+Los archivos de este repositorio están listos para GitHub Pages. Si el enlace aún da 404, un administrador debe activar **Settings → Pages → Deploy from a branch → main → / (root) → Save**. Para una prueba de varios dispositivos sincronizados se requiere un servidor, que esta versión no incluye.
